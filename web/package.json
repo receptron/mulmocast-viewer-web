@@ -12,14 +12,14 @@
     "format": "prettier --write 'src/**/*.{ts,json,yaml,vue}' *.json *.ts *.mjs"
   },
   "dependencies": {
-    "@mulmocast/types": "^2.21.0",
+    "@mulmocast/types": "^2.25.0",
     "@tailwindcss/vite": "^4.3.5",
     "@unhead/vue": "^3.4.3",
     "@vueuse/core": "^15.0.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-vue-next": "^1.0.0",
-    "mulmocast-viewer": "^0.2.4",
+    "mulmocast-viewer": "^1.0.2",
     "reka-ui": "^2.11.0",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
