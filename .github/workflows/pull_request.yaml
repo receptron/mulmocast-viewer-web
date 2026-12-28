@@ -36,3 +36,7 @@ jobs:
       run: yarn run type-check
     - name: Build web
       run: yarn run build
+    - name: Type check server
+      run: yarn workspace server run type-check
+    - name: Build server
+      run: yarn workspace server run build

@@ -11,7 +11,7 @@
     "dev": "yarn workspace web run dev",
     "dev:server": "yarn workspace server run dev",
     "build": "yarn workspace web run build",
-    "build:server": "yarn workspace server run build",
+    "build:server": "yarn build && yarn workspace server run build",
     "lint": "yarn workspace web run lint",
     "deploy": "yarn workspace web run build && yarn workspace server run deploy",
     "type-check": "yarn workspace web type-check",

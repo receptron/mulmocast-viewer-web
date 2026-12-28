@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "wrangler dev --config ../wrangler.jsonc",
+    "build": "wrangler deploy --dry-run --cwd .. --outdir server/dist",
+    "type-check": "tsc --noEmit",
     "deploy": "wrangler deploy --config ../wrangler.jsonc",
     "cf-typegen": "wrangler types"
   },
