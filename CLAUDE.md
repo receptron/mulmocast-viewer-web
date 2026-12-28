@@ -37,7 +37,7 @@ yarn build
 
 # Build backend
 yarn build:server
-# or: yarn workspace server run build
+# or, when web/dist already exists: yarn workspace server run build
 ```
 
 ### Linting and Formatting
@@ -53,8 +53,8 @@ yarn format
 ### Type Checking
 
 ```bash
-# Type check Vue files (web workspace)
-yarn workspace web run type-check
+# Type check both workspaces
+yarn type-check
 ```
 
 ### Deployment
@@ -64,19 +64,7 @@ yarn workspace web run type-check
 yarn workspace server run deploy
 ```
 
-Note: The deployment uses the single `mulmocast-viewer` worker name defined in `wrangler.jsonc`. Environment configuration is managed via the web workspace's config files (`config:dev` / `config:prod` scripts).
-
-### Environment Configuration
-
-The web workspace has environment-specific config files:
-
-```bash
-# Switch to dev config
-yarn workspace web run config:dev
-
-# Switch to prod config
-yarn workspace web run config:prod
-```
+Note: The deployment uses the single `mulmocast-viewer` worker name defined in `wrangler.jsonc`.
 
 ## Architecture Details
 
@@ -113,7 +101,7 @@ yarn workspace web run config:prod
 
 **Configuration:**
 
-- Config files in `web/src/configs/` - `config.ts` is generated from `config-dev.ts` or `config-prod.ts`
+- Config file: `web/src/configs/config.ts`
 - Vite uses `@` alias pointing to `web/src/`
 - ESLint configured with strict TypeScript rules, Vue rules, and SonarJS
 - Prettier integration with Tailwind plugin
