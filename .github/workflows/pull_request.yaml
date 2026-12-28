@@ -32,7 +32,9 @@ jobs:
       run: yarn install
     - name: Lint web
       run: yarn run lint
-    - name: Type check web
+    - name: Type check web and server
       run: yarn run type-check
     - name: Build web
       run: yarn run build
+    - name: Build server
+      run: yarn workspace server run build

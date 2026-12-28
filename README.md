@@ -13,7 +13,7 @@ A Vue 3 + Hono + Cloudflare Workers application built with Vite and deployed on 
 │  │  ├─ router/          # Vue Router (SPA routing with i18n)
 │  │  ├─ views/           # Page components
 │  │  ├─ i18n/            # Internationalization (en, ja)
-│  │  ├─ configs/         # Environment configs (dev/prod)
+│  │  ├─ configs/         # App config
 │  │  ├─ lib/             # Utilities
 │  │  └─ main.ts          # Client entry
 │  ├─ vite.config.ts      # Vite config (Vue / Tailwind v4)
@@ -78,7 +78,7 @@ yarn build
 
 ```bash
 yarn build:server
-# or: yarn workspace server run build
+# or, when web/dist already exists: yarn workspace server run build
 ```
 
 ### Linting & Formatting
@@ -91,28 +91,11 @@ yarn lint
 yarn format
 ```
 
-### Environment Configuration
-
-```bash
-# Switch to dev config
-yarn workspace web run config:dev
-
-# Switch to prod config
-yarn workspace web run config:prod
-```
-
 ### Deployment (Cloudflare Workers)
 
-**Deploy to dev environment**
-
 ```bash
-yarn workspace server run deploy
-```
-
-**Deploy to production**
-
-```bash
-yarn workspace server run deploy-prod
+# Build the web part, then deploy
+yarn deploy
 ```
 
 ## UI Components (shadcn-vue)
