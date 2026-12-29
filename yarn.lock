@@ -2839,10 +2839,10 @@ muggle-string@^0.4.1:
   resolved "https://registry.yarnpkg.com/muggle-string/-/muggle-string-0.4.1.tgz#3b366bd43b32f809dc20659534dd30e7c8a0d328"
   integrity sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==
 
-mulmocast-viewer@^1.0.2:
-  version "1.0.2"
-  resolved "https://registry.yarnpkg.com/mulmocast-viewer/-/mulmocast-viewer-1.0.2.tgz#ba1c7cc7aa704c8486844bdfc8affa7020d1c557"
-  integrity sha512-DAyLsAjSNpQuwh781ETr/ysFPtsUpq7EcHAeWBS0BM0FPxIOuOfcjGkHmezKkzaByme7eU8hCwTWd/C1dZE80w==
+mulmocast-viewer@^1.1.0:
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/mulmocast-viewer/-/mulmocast-viewer-1.1.0.tgz#bead92ab52b2a7fd529032ead66e5f5618e81142"
+  integrity sha512-LbfuWQM+1nAEhKpD7d2B8kss4KCxTdzAL0VkFqyLSIiQtTM9XKiO+IlyI7UuzcOMhB4kILZj6IR2w/2jHJvZqg==
   dependencies:
     "@mulmocast/types" "2.25.0"
 
